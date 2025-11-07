@@ -1,0 +1,24 @@
+n = int(input())
+
+a = int(input())
+b = int(input())
+
+mn = a
+mn1 = b
+mx = a
+mx1 = b
+
+for x in range(n-2):
+    d = int(input())
+    if d < mn:
+        mn1 = mn
+        mn = d
+    elif d > mx:
+        mx1 = mx
+        mx = d
+    elif (d > mx1) and (d < mx):
+        mx1 = d
+    elif (d > mn) and (d < mn1):
+        mn1 = d
+c = mx1-mn1
+print(c)
